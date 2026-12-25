@@ -4,6 +4,8 @@ Personal website for [Sampath Mora](https://www.linkedin.com/in/smora/), Staff S
 
 Built with Next.js (App Router), TypeScript, Tailwind CSS, and Framer Motion. Designed for zero-config hosting on Vercel.
 
+Production site: [https://sampathmora.vercel.app](https://sampathmora.vercel.app)
+
 ## Local setup
 
 ```bash
@@ -25,7 +27,7 @@ npx tsc --noEmit
 
 1. Import this repository in [Vercel](https://vercel.com/new).
 2. Keep the default Next.js settings. No extra build configuration is required.
-3. Optionally set `NEXT_PUBLIC_SITE_URL` to the production URL so metadata, Open Graph tags, `robots.txt`, and the sitemap use the live domain.
+3. Optionally set `NEXT_PUBLIC_SITE_URL` to override the default production URL (`https://sampathmora.vercel.app`) used by metadata, Open Graph tags, `robots.txt`, and the sitemap.
 
 Vercel will install dependencies, run `next build`, and serve the App Router site automatically.
 
