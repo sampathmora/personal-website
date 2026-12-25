@@ -36,3 +36,4 @@ Vercel will install dependencies, run `next build`, and serve the App Router sit
 - Profile details come from Sampath’s LinkedIn export and resume.
 - Phone number is intentionally omitted from the public site.
 - Project links point only to live or public URLs.
+- `/card` is a phone-first digital business card with a QR code and vCard download. The vCard does not include a phone number.
