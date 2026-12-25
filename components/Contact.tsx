@@ -1,6 +1,8 @@
 import { Magnetic } from "@/components/Magnetic";
 import { Reveal } from "@/components/Reveal";
+import { ShareButton } from "@/components/ShareButton";
 import { site } from "@/lib/content";
+import type { SiteQr } from "@/lib/qr";
 
 const links = [
   { label: "Email", href: `mailto:${site.email}`, detail: site.email },
@@ -8,7 +10,7 @@ const links = [
   { label: "GitHub", href: site.github, detail: "github.com/sampathmora" },
 ];
 
-export function Contact() {
+export function Contact({ qr }: { qr: SiteQr }) {
   return (
     <section
       id="contact"
@@ -26,6 +28,9 @@ export function Contact() {
             Open to thoughtful conversations about engineering, product, and
             teams that care about craft.
           </p>
+          <div className="mt-6">
+            <ShareButton qr={qr} label="Share QR" />
+          </div>
         </Reveal>
 
         <div className="mt-12 grid gap-4 md:grid-cols-3">

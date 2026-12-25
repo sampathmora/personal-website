@@ -1,10 +1,12 @@
 "use client";
 
+import { ShareButton } from "@/components/ShareButton";
 import { navItems, site } from "@/lib/content";
+import type { SiteQr } from "@/lib/qr";
 import { ThemeToggle } from "@/components/ThemeToggle";
 import { useEffect, useState } from "react";
 
-export function Nav() {
+export function Nav({ qr }: { qr: SiteQr }) {
   const [active, setActive] = useState<string>("");
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
@@ -80,10 +82,12 @@ export function Nav() {
               />
             </a>
           ))}
+          <ShareButton qr={qr} />
           <ThemeToggle />
         </nav>
 
         <div className="flex items-center gap-3 md:hidden">
+          <ShareButton qr={qr} label="QR" />
           <ThemeToggle />
           <button
             type="button"
